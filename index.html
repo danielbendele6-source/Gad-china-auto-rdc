@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="GAD CHINA AUTO RDC : votre passerelle automobile entre la Chine et la République démocratique du Congo.">
+
+<title>GAD CHINA AUTO RDC | Automobile Chine–RDC</title>
+
+<style>
+:root {
+  --blue:#0756a5;
+  --dark:#092746;
+  --yellow:#f7c600;
+  --light:#f3f7fc;
+  --white:#ffffff;
+}
+
+* {
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+html {
+  scroll-behavior:smooth;
+}
+
+body {
+  font-family:Arial,sans-serif;
+  color:var(--dark);
+  background:white;
+  line-height:1.6;
+}
+
+header {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:16px 7%;
+  background:white;
+  box-shadow:0 3px 15px #00000012;
+  position:sticky;
+  top:0;
+  z-index:100;
+}
+
+.logo {
+  font-size:19px;
+  font-weight:900;
+  color:var(--blue);
+}
+
+.logo span {
+  color:#d4a900;
+}
+
+nav {
+  display:flex;
+  gap:20px;
+}
+
+nav a {
+  text-decoration:none;
+  color:var(--dark);
+  font-weight:bold;
+  font-size:14px;
+}
+
+nav a:hover {
+  color:var(--blue);
+}
+
+.hero {
+  min-height:480px;
+  padding:85px 7%;
+  background:
+  linear-gradient(110deg,#061e3b 5%,#0756a5 100%);
+  color:white;
+  display:flex;
+  align-items:center;
+}
+
+.hero-content {
+  max-width:780px;
+}
+
+.hero .tag {
+  color:var(--yellow);
+  font-weight:bold;
+  margin-bottom:20px;
+}
+
+.hero h1 {
+  font-size:clamp(35px,6vw,58px);
+  line-height:1.15;
+  margin-bottom:22px;
+}
+
+.hero p {
+  font-size:18px;
+  max-width:650px;
+  margin-bottom:15px;
+}
+
+.btn {
+  display:inline-block;
+  background:var(--yellow);
+  color:#10243a;
+  padding:13px 22px;
+  border-radius:8px;
+  text-decoration:none;
+  font-weight:bold;
+  margin-top:15px;
+  transition:.2s;
+}
+
+.btn:hover {
+  transform:translateY(-3px);
+}
+
+section {
+  padding:65px 7%;
+}
+
+.section-title {
+  text-align:center;
+  margin-bottom:35px;
+}
+
+.section-title h2 {
+  font-size:32px;
+  color:var(--blue);
+  margin-bottom:10px;
+}
+
+.section-title p {
+  color:#64748b;
+}
+
+.intro {
+  max-width:900px;
+  margin:auto;
+  line-height:1.9;
+  text-align:center;
+}
+
+.band {
+  background:var(--light);
+}
+
+.cards {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:23px;
+}
+
+.card {
+  background:white;
+  border-radius:14px;
+  overflow:hidden;
+  border:1px solid #e5eaf1;
+  box-shadow:0 5px 20px #00000008;
+  transition:.25s;
+}
+
+.card:hover {
+  transform:translateY(-5px);
+  box-shadow:0 10px 25px #00000015;
+}
+
+.card img {
+  width:100%;
+  height:190px;
+  object-fit:contain;
+  background:#fff;
+  padding:10px;
+}
+
+.card-content {
+  padding:20px;
+}
+
+.card h3 {
+  color:var(--blue);
+  margin-bottom:8px;
+}
+
+.card p {
+  color:#64748b;
+  font-size:14px;
+}
+
+.card .btn {
+  margin-top:12px;
+  font-size:13px;
+}
+
+.icon {
+  font-size:40px;
+  margin-bottom:10px;
+}
+
+.info-card {
+  padding:25px;
+  background:white;
+  border-radius:14px;
+  border:1px solid #e5eaf1;
+}
+
+.info-card h3 {
+  color:var(--blue);
+  margin-bottom:10px;
+}
+
+.partner {
+  background:linear-gradient(120deg,#082c53,#0756a5);
+  color:white;
+  text-align:center;
+}
+
+.partner h2 {
+  font-size:32px;
+  margin-bottom:15px;
+}
+
+.partner p {
+  max-width:750px;
+  margin:auto;
+}
+
+.contact {
+  background:var(--dark);
+  color:white;
+  text-align:center;
+}
+
+.contact h2 {
+  font-size:32px;
+  margin-bottom:15px;
+}
+
+.contact p {
+  margin:10px 0;
+}
+
+.contact-buttons {
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:12px;
+}
+
+.facebook {
+  background:#1877f2;
+  color:white;
+}
+
+footer {
+  background:#06182b;
+  color:#dce6f2;
+  text-align:center;
+  padding:30px 7%;
+}
+
+footer strong {
+  color:var(--yellow);
+}
+
+.small {
+  font-size:12px;
+  color:#9aaabe;
+  margin-top:20px;
+}
+
+@media(max-width:650px) {
+
+  header {
+    flex-direction:column;
+    gap:12px;
+  }
+
+  nav {
+    gap:13px;
+    flex-wrap:wrap;
+    justify-content:center;
+  }
+
+  nav a {
+    font-size:12px;
+  }
+
+  .hero {
+    padding:65px 7%;
+    min-height:420px;
+  }
+
+  .hero p {
+    font-size:16px;
+  }
+
+  section {
+    padding:48px 6%;
+  }
+
+  .section-title h2 {
+    font-size:27px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+  <div class="logo">
+    GAD <span>CHINA AUTO</span> RDC 🇨🇩
+  </div>
+
+  <nav>
+    <a href="#accueil">Accueil</a>
+    <a href="#apropos">À propos</a>
+    <a href="#vehicules">Véhicules</a>
+    <a href="#partenaires">Partenaires</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+</header>
+
+<main>
+
+<section class="hero" id="accueil">
+
+  <div class="hero-content">
+
+    <p class="tag">🇨🇩 RDC — 🇨🇳 CHINE</p>
+
+    <h1>
+      La Chine automobile à la portée du marché congolais.
+    </h1>
+
+    <p>
+      Découvrez les véhicules des constructeurs chinois.
+      GAD CHINA AUTO RDC facilite les échanges d'informations
+      entre les personnes intéressées en RDC et les fournisseurs.
+    </p>
+
+    <a href="#vehicules" class="btn">
+      Découvrir les véhicules →
+    </a>
+
+  </div>
+
+</section>
+
+<section id="apropos">
+
+  <div class="section-title">
+    <h2>Bienvenue chez GAD CHINA AUTO RDC</h2>
+    <p>Une initiative entrepreneuriale congolaise.</p>
+  </div>
+
+  <div class="intro">
+
+    <p>
+      <strong>GAD CHINA AUTO RDC</strong> est une initiative
+      fondée par <strong>GAD Kabeya</strong>, en République
+      démocratique du Congo.
+    </p>
+
+    <br>
+
+    <p>
+      Notre ambition est de rapprocher le marché automobile
+      chinois du marché congolais, notamment à Kinshasa.
+      Nous travaillons à développer des relations avec
+      des fournisseurs et partenaires automobiles chinois.
+    </p>
+
+    <br>
+
+    <p>
+      Notre objectif est de faciliter la recherche de véhicules,
+      la circulation des informations et les possibilités
+      de collaboration commerciale.
+    </p>
+
+  </div>
+
+</section>
+
+<section class="band" id="vehicules">
+
+  <div class="section-title">
+    <h2>Notre catalogue automobile</h2>
+    <p>Découvrez quelques modèles de constructeurs chinois.</p>
+  </div>
+
+  <div class="cards">
+
+    <article class="card">
+      <img src="images/byd-atto-3-web.jpg" alt="BYD Atto 3">
+      <div class="card-content">
+        <h3>BYD Atto 3</h3>
+        <p>SUV électrique moderne.</p>
+        <a class="btn" href="https://wa.me/243855659096?text=Bonjour%2C%20je%20souhaite%20des%20informations%20sur%20la%20BYD%20Atto%203." target="_blank" rel="noopener">Demander le prix</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="images/geely-galaxy-l7-web.jpg" alt="Geely Galaxy L7">
+      <div class="card-content">
+        <h3>Geely Galaxy L7</h3>
+        <p>SUV hybride rechargeable.</p>
+        <a class="btn" href="https://wa.me/243855659096?text=Bonjour%2C%20je%20souhaite%20des%20informations%20sur%20la%20Geely%20Galaxy%20L7." target="_blank" rel="noopener">Demander le prix</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="images/byd-seal-web.jpg" alt="BYD Seal">
+      <div class="card-content">
+        <h3>BYD Seal</h3>
+        <p>Berline électrique.</p>
+        <a class="btn" href="https://wa.me/243855659096?text=Bonjour%2C%20je%20souhaite%20des%20informations%20sur%20la%20BYD%20Seal." target="_blank" rel="noopener">Demander le prix</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="images/nio-es6-web.jpg" alt="NIO ES6">
+      <div class="card-content">
+        <h3>NIO ES6</h3>
+        <p>SUV électrique.</p>
+        <a class="btn" href="https://wa.me/243855659096?text=Bonjour%2C%20je%20souhaite%20des%20informations%20sur%20la%20NIO%20ES6." target="_blank" rel="noopener">Demander le prix</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="images/wuling-mini-ev-web.jpg" alt="Wuling Mini EV">
+      <div class="card-content">
+        <h3>Wuling Mini EV</h3>
+        <p>Petite voiture électrique urbaine.</p>
+        <a class="btn" href="https://wa.me/243855659096?text=Bonjour%2C%20je%20souhaite%20des%20informations%20sur%20la%20Wuling%20Mini%20EV." target="_blank" rel="noopener">Demander le prix</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="images/byd-dolphin-web.jpg" alt="BYD Dolphin">
+      <div class="card-content">
+        <h3>BYD Dolphin</h3>
+        <p>Voiture électrique compacte.</p>
+        <a class="btn" href="https://wa.me/243855659096?text=Bonjour%2C%20je%20souhaite%20des%20informations%20sur%20la%20BYD%20Dolphin." target="_blank" rel="noopener">Demander le prix</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="images/byd-song-plus-web.jpg" alt="BYD Song Plus">
+      <div class="card-content">
+        <h3>BYD Song Plus</h3>
+        <p>SUV hybride ou électrique selon la version.</p>
+        <a class="btn" href="https://wa.me/243855659096?text=Bonjour%2C%20je%20souhaite%20des%20informations%20sur%20la%20BYD%20Song%20Plus." target="_blank" rel="noopener">Demander le prix</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="images/byd-han-web.jpg" alt="BYD Han">
+      <div class="card-content">
+        <h3>BYD Han</h3>
+        <p>Berline haut de gamme.</p>
+        <a class="btn" href="https://wa.me/243855659096?text=Bonjour%2C%20je%20souhaite%20des%20informations%20sur%20la%20BYD%20Han." target="_blank" rel="noopener">Demander le prix</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="images/chery-tiggo-7-web.jpg" alt="Chery Tiggo 7">
+      <div class="card-content">
+        <h3>Chery Tiggo 7</h3>
+        <p>SUV familial.</p>
+        <a class="btn" href="https://wa.me/243855659096?text=Bonjour%2C%20je%20souhaite%20des%20informations%20sur%20le%20Chery%20Tiggo%207." target="_blank" rel="noopener">Demander le prix</a>
+      </div>
+    </article>
+
+  </div>
+
+  <p class="small">
+    Les véhicules présentés sont proposés à titre informatif.
+    Les prix, caractéristiques, disponibilités et conditions
+    d'approvisionnement doivent être confirmés auprès des fournisseurs.
+  </p>
+
+</section>
+
+<section>
+
+  <div class="section-title">
+    <h2>Notre ambition</h2>
+    <p>Construire des relations commerciales durables.</p>
+  </div>
+
+  <div class="cards">
+
+    <article class="info-card">
+      <div class="icon">🤝</div>
+      <h3>Partenariats</h3>
+      <p>
+        Développer des relations professionnelles avec
+        les fournisseurs et acteurs automobiles chinois.
+      </p>
+    </article>
+
+    <article class="info-card">
+      <div class="icon">🌍</div>
+      <h3>Connexion Chine–RDC</h3>
+      <p>
+        Faciliter les échanges d'informations entre
+        les marchés chinois et congolais.
+      </p>
+    </article>
+
+    <article class="info-card">
+      <div class="icon">🚘</div>
+      <h3>Recherche automobile</h3>
+      <p>
+        Recevoir les demandes et orienter les personnes
+        intéressées vers les informations disponibles.
+      </p>
+    </article>
+
+  </div>
+
+</section>
+
+<section class="partner" id="partenaires">
+
+  <h2>Vous êtes fournisseur automobile en Chine ?</h2>
+
+  <p>
+    GAD CHINA AUTO RDC souhaite développer des collaborations
+    avec les constructeurs, exportateurs et fournisseurs
+    automobiles intéressés par le marché de la RDC.
+  </p>
+
+  <a class="btn"
+     href="https://wa.me/243855659096?text=Bonjour%2C%20je%20souhaite%20discuter%20d'un%20partenariat%20avec%20GAD%20CHINA%20AUTO%20RDC."
+     target="_blank" rel="noopener">
+    Proposer un partenariat
+  </a>
+
+</section>
+
+<section class="contact" id="contact">
+
+  <h2>Contactez-nous</h2>
+
+  <p>
+    Vous recherchez un véhicule ou souhaitez collaborer
+    avec notre initiative ?
+  </p>
+
+  <p><strong>📍 Kinshasa, RDC 🇨🇩</strong></p>
+
+  <div class="contact-buttons">
+
+    <a class="btn"
+       href="https://wa.me/243855659096"
+       target="_blank" rel="noopener">
+       💬 WhatsApp
+    </a>
+
+    <a class="btn facebook"
+       href="https://www.facebook.com/profile.php?id=61594256103888"
+       target="_blank" rel="noopener">
+       📘 Facebook
+    </a>
+
+  </div>
+
+</section>
+
+</main>
+
+<footer>
+
+  <p><strong>GAD CHINA AUTO RDC 🇨🇩🇨🇳</strong></p>
+
+  <p>Un pont commercial entre la Chine et la RDC.</p>
+
+  <p>Fondé par GAD Kabeya.</p>
+
+  <p class="small">
+    © 2026 GAD CHINA AUTO RDC. Tous droits réservés.
+  </p>
+
+</footer>
+
+</body>
+</html>
